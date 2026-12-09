@@ -1,20 +1,20 @@
 {
-  "name": "sqlalchemy_celery_beat",
-  "package": "sqlalchemy_celery_beat",
-  "version": "1.0.0",
-  "title": "مكتبة sqlalchemy_celery_beat — مكتبة sqlalchemy_celery_beat للغة APL للغة APL",
-  "description": "مكتبة sqlalchemy_celery_beat للغة APL. كلمات عربية للغة APL تلف حزمة sqlalchemy_celery_beat.",
-  "entry": "sqlalchemy_celery_beat_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "sqlalchemy_celery_beat"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "sqlalchemy_celery_beat"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-sqlalchemy_celery_beat"
+ "name": "sqlalchemy_celery_beat",
+ "package": "sqlalchemy_celery_beat",
+ "version": "1.0.0",
+ "title": "مكتبة sqlalchemy_celery_beat للغة APL",
+ "description": "مكتبة sqlalchemy_celery_beat للغة APL. كلمات عربية للغة APL تلف حزمة sqlalchemy_celery_beat.",
+ "entry": "sqlalchemy_celery_beat_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "sqlalchemy_celery_beat"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "sqlalchemy_celery_beat"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-sqlalchemy_celery_beat"
 }
