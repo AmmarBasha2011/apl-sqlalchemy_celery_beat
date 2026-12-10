@@ -3,7 +3,7 @@
  "package": "sqlalchemy_celery_beat",
  "version": "1.0.0",
  "title": "مكتبة sqlalchemy_celery_beat للغة APL",
- "description": "مكتبة sqlalchemy_celery_beat للغة APL. كلمات عربية للغة APL تلف حزمة sqlalchemy_celery_beat.",
+ "description": "جدولة مهام Celery في قاعدة بيانات بأسماء عربية: الجداول والمواعيد.",
  "entry": "sqlalchemy_celery_beat_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
